@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Outfit:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+  --bg-color: #ffffff;
+  --text-color: #585858;
+  --surface-color: #f0f4f9;
+  --surface-hover: #e2e6eb;
+  --surface-active: #dfe4ea;
+  --user-msg-bg: #e9f0ff;
+  --model-msg-bg: #f0f4f9;
+  --heading-color: #333;
+  --input-bg: #f0f4f9;
+}
+
+body.dark {
+  --bg-color: #131314;
+  --text-color: #c4c7c5;
+  --surface-color: #1e1f20;
+  --surface-hover: #333537;
+  --surface-active: #444746;
+  --user-msg-bg: #4b90ff33;
+  --model-msg-bg: #1e1f20;
+  --heading-color: #e3e3e3;
+  --input-bg: #1e1f20;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: all 0.3s ease;
+}
+
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Outfit;
+}
+
+#root {
+  display: flex;
+  min-height: 100vh;
+}
